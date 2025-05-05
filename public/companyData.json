@@ -1,0 +1,392 @@
+[
+    {
+        "id": "1",
+        "name": "TechNova Solutions",
+        "logo": "https://i.ibb.co/WWMrGYcq/download.png",
+        "location": "Bangalore, India",
+        "website": "https://technova.com",
+        "industry": "Software Development",
+        "jobs": [
+            {
+                "id": "job-001",
+                "title": "Frontend Developer",
+                "bannerImage": "https://i.ibb.co/6JJ5NKN2/360-F-308823955-XTMT8-TNKm-OYn-PEwm-Emfnskg-Nq-Qv3h-QE5.jpg",
+                "location": "Remote",
+                "salary": "$60,000 - $80,000",
+                "jobType": "Full-time",
+                "description": "Develop interactive UI using modern frameworks.",
+                "requirements": [
+                    "Proficient in HTML, CSS, and JavaScript",
+                    "Experience with React or Vue.js",
+                    "Familiarity with RESTful APIs",
+                    "Good understanding of responsive design",
+                    "Excellent problem-solving skills"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "2",
+        "name": "CodeCraft Inc.",
+        "logo": "https://i.ibb.co/BVnhzWPT/download.jpg",
+        "location": "Pune, India",
+        "website": "https://codecraft.io",
+        "industry": "Software Development",
+        "jobs": [
+            {
+                "id": "job-002",
+                "title": "Backend Developer",
+                "bannerImage": "https://i.ibb.co/gM7wz1GF/back-end-development-banner-concept-260nw-422011339.webp",
+                "location": "Pune, India",
+                "salary": "$70,000 - $90,000",
+                "jobType": "Full-time",
+                "description": "Build scalable backend systems using Node.js.",
+                "requirements": [
+                    "Experience in Node.js and Express",
+                    "Understanding of MongoDB and SQL",
+                    "Knowledge of authentication and security",
+                    "REST API design and implementation",
+                    "Debugging and performance optimization"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "3",
+        "name": "Innovatech Labs",
+        "logo": "https://i.ibb.co/DgMmmqyt/download.jpg",
+        "location": "Hyderabad, India",
+        "website": "https://innovatechlabs.com",
+        "industry": "Software Development",
+        "jobs": [
+            {
+                "id": "job-003",
+                "title": "UI/UX Designer",
+                "bannerImage": "https://i.ibb.co/mCJy8jFs/c49eb886409381-5d987e6142e5f.png",
+                "location": "Remote",
+                "salary": "$50,000 - $70,000",
+                "jobType": "Full-time",
+                "description": "Design user-friendly interfaces and experiences.",
+                "requirements": [
+                    "Experience with Figma or Adobe XD",
+                    "Understanding of user-centered design",
+                    "Ability to create wireframes and prototypes",
+                    "Collaboration with developers",
+                    "Attention to detail"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "4",
+        "name": "PixelEdge Technologies",
+        "logo": "https://i.ibb.co/jPknX6j8/download.png",
+        "location": "Kolkata, India",
+        "website": "https://pixel-edge.com",
+        "industry": "Software Development",
+        "jobs": [
+            {
+                "id": "job-004",
+                "title": "Full Stack Developer",
+                "bannerImage": "https://i.ibb.co/FCtgcQT/web-development-banner-icon-business-260nw-1812243436.webp",
+                "location": "Kolkata, India",
+                "salary": "$75,000 - $95,000",
+                "jobType": "Full-time",
+                "description": "Work on both frontend and backend technologies.",
+                "requirements": [
+                    "React.js and Node.js experience",
+                    "MongoDB and PostgreSQL knowledge",
+                    "REST and GraphQL API integration",
+                    "Version control with Git",
+                    "Deployment on cloud platforms"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "5",
+        "name": "NextGen Web",
+        "logo": "https://i.ibb.co/v4RbRQK9/download.jpg",
+        "location": "Mumbai, India",
+        "website": "https://nextgenweb.dev",
+        "industry": "Software Development",
+        "jobs": [
+            {
+                "id": "job-005",
+                "title": "DevOps Engineer",
+                "bannerImage": "https://i.ibb.co/pS8pYhX/360-F-512045284-gsb-Cu75oyq-Ho59-Mcc-Blt-Je0s-JRck1-PPa.jpg",
+                "location": "Remote",
+                "salary": "$80,000 - $100,000",
+                "jobType": "Full-time",
+                "description": "Automate CI/CD pipelines and infrastructure.",
+                "requirements": [
+                    "Experience with Docker and Kubernetes",
+                    "CI/CD tools like Jenkins or GitHub Actions",
+                    "AWS or Azure cloud knowledge",
+                    "Infrastructure as Code with Terraform",
+                    "Monitoring and alerting systems"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "6",
+        "name": "SkyNet Solutions",
+        "logo": "https://i.ibb.co/MyVWPqJv/download.png",
+        "location": "Delhi, India",
+        "website": "https://skynet.com",
+        "industry": "Software Development",
+        "jobs": [
+            {
+                "id": "job-006",
+                "title": "Mobile App Developer",
+                "bannerImage": "https://i.ibb.co/4wtrxqRc/app-development-banner-33099-1720.jpg",
+                "location": "Delhi, India",
+                "salary": "$65,000 - $85,000",
+                "jobType": "Full-time",
+                "description": "Build cross-platform apps using Flutter.",
+                "requirements": [
+                    "Proficiency in Flutter and Dart",
+                    "Experience with mobile APIs",
+                    "App store deployment experience",
+                    "Strong UI/UX design sense",
+                    "Debugging mobile applications"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "7",
+        "name": "CyberCore Tech",
+        "logo": "https://i.ibb.co/d4ygCfTR/download.jpg",
+        "location": "Chennai, India",
+        "website": "https://cybercoretech.in",
+        "industry": "Cybersecurity",
+        "jobs": [
+            {
+                "id": "job-007",
+                "title": "Security Analyst",
+                "bannerImage": "https://i.ibb.co/Fb0k2prG/corporate-investigator-touching-security-analyst-260nw-375480721.webp",
+                "location": "Remote",
+                "salary": "$70,000 - $90,000",
+                "jobType": "Full-time",
+                "description": "Monitor and secure web applications.",
+                "requirements": [
+                    "Knowledge of OWASP top 10",
+                    "Penetration testing experience",
+                    "SIEM tools usage",
+                    "Security compliance standards",
+                    "Incident response handling"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "8",
+        "name": "BrightPixel Pvt Ltd",
+        "logo": "https://i.ibb.co/99tmX4hR/download.jpg",
+        "location": "Ahmedabad, India",
+        "website": "https://brightpixel.in",
+        "industry": "Software Development",
+        "jobs": [
+            {
+                "id": "job-008",
+                "title": "QA Engineer",
+                "bannerImage": "https://i.ibb.co/HTjpxx6G/1711527974564.jpg",
+                "location": "Ahmedabad, India",
+                "salary": "$55,000 - $70,000",
+                "jobType": "Full-time",
+                "description": "Test and ensure software quality.",
+                "requirements": [
+                    "Manual and automation testing",
+                    "Selenium or Cypress knowledge",
+                    "Bug tracking tools like JIRA",
+                    "Test case writing",
+                    "Cross-browser compatibility"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "9",
+        "name": "LogicNest",
+        "logo": "https://i.ibb.co/KjHPwNzy/download.jpg",
+        "location": "Jaipur, India",
+        "website": "https://logicnest.com",
+        "industry": "Software Development",
+        "jobs": [
+            {
+                "id": "job-009",
+                "title": "Product Manager",
+                "bannerImage": "https://i.ibb.co/wh922hDt/product-management-illustration-banner-icons-260nw-1869035104.webp",
+                "location": "Hybrid",
+                "salary": "$85,000 - $110,000",
+                "jobType": "Full-time",
+                "description": "Lead product development and strategy.",
+                "requirements": [
+                    "Product lifecycle knowledge",
+                    "Strong communication skills",
+                    "Agile and Scrum methodologies",
+                    "Market research skills",
+                    "Cross-functional team leadership"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "10",
+        "name": "NeoSoft Corp",
+        "logo": "https://i.ibb.co/RkSGqXjM/download.png",
+        "location": "Lucknow, India",
+        "website": "https://neosoft.io",
+        "industry": "Software Development",
+        "jobs": [
+            {
+                "id": "job-010",
+                "title": "Data Scientist",
+                "bannerImage": "https://i.ibb.co/q3SQtYfR/230532-0-20234000-1738134950-data-science-classes-100682563-orig.webp",
+                "location": "Remote",
+                "salary": "$90,000 - $120,000",
+                "jobType": "Full-time",
+                "description": "Analyze and model data for insights.",
+                "requirements": [
+                    "Python and data libraries (Pandas, NumPy)",
+                    "Machine Learning with Scikit-learn",
+                    "SQL and NoSQL databases",
+                    "Data visualization with Tableau",
+                    "Statistical analysis skills"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "11",
+        "name": "QuantumByte",
+        "logo": "https://i.ibb.co/rfqx13mT/download.png",
+        "location": "Bhopal, India",
+        "website": "https://quantumbyte.tech",
+        "industry": "AI & ML",
+        "jobs": [
+            {
+                "id": "job-011",
+                "title": "AI Engineer",
+                "bannerImage": "https://i.ibb.co/RT3m0VjJ/AI-data-engineer.png",
+                "location": "Remote",
+                "salary": "$100,000 - $130,000",
+                "jobType": "Full-time",
+                "description": "Develop AI models and systems.",
+                "requirements": [
+                    "TensorFlow or PyTorch knowledge",
+                    "Model training and evaluation",
+                    "Experience with NLP or CV",
+                    "Cloud deployment of models",
+                    "Research and innovation mindset"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "12",
+        "name": "AppBrew Technologies",
+        "logo": "https://i.ibb.co/7dYjJkMC/download.png",
+        "location": "Indore, India",
+        "website": "https://appbrew.io",
+        "industry": "Mobile Development",
+        "jobs": [
+            {
+                "id": "job-012",
+                "title": "iOS Developer",
+                "bannerImage": "https://i.ibb.co/ppy8tDh/ios-developers.webp",
+                "location": "Indore, India",
+                "salary": "$70,000 - $90,000",
+                "jobType": "Full-time",
+                "description": "Develop and maintain iOS applications.",
+                "requirements": [
+                    "Swift and Xcode experience",
+                    "REST API integration",
+                    "Apple Human Interface Guidelines",
+                    "Unit and UI testing",
+                    "Publishing to App Store"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "13",
+        "name": "Bitverse Technologies",
+        "logo": "https://i.ibb.co/Kp2DrdjL/download.png",
+        "location": "Noida, India",
+        "website": "https://bitverse.dev",
+        "industry": "Blockchain",
+        "jobs": [
+            {
+                "id": "job-013",
+                "title": "Blockchain Developer",
+                "bannerImage": "https://i.ibb.co/HfwdwkvY/vector-blockchain-poster-1441-1999.jpg",
+                "location": "Remote",
+                "salary": "$95,000 - $125,000",
+                "jobType": "Full-time",
+                "description": "Create and maintain blockchain solutions.",
+                "requirements": [
+                    "Solidity and smart contracts",
+                    "Ethereum or Polygon knowledge",
+                    "DApp development",
+                    "Web3.js or ethers.js experience",
+                    "Security best practices"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "14",
+        "name": "ZenithWorks",
+        "logo": "https://i.ibb.co/99BRpRRT/download.png",
+        "location": "Surat, India",
+        "website": "https://zenithworks.in",
+        "industry": "IT Services",
+        "jobs": [
+            {
+                "id": "job-014",
+                "title": "Technical Support Engineer",
+                "bannerImage": "https://i.ibb.co/S4qRhY7K/download.jpg",
+                "location": "Surat, India",
+                "salary": "$45,000 - $60,000",
+                "jobType": "Full-time",
+                "description": "Provide technical assistance to clients.",
+                "requirements": [
+                    "Good communication skills",
+                    "Problem-solving attitude",
+                    "Familiarity with Windows/Linux",
+                    "Ticketing system experience",
+                    "Basic networking knowledge"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "15",
+        "name": "MindMatrix Pvt Ltd",
+        "logo": "https://i.ibb.co/xK6VG4Bj/download.jpg",
+        "location": "Nagpur, India",
+        "website": "https://mindmatrix.com",
+        "industry": "EdTech",
+        "jobs": [
+            {
+                "id": "job-015",
+                "title": "Content Developer",
+                "bannerImage": "https://i.ibb.co/BVgYrKHf/mindmatrix-inc-cover.jpg",
+                "location": "Remote",
+                "salary": "$50,000 - $65,000",
+                "jobType": "Full-time",
+                "description": "Create educational content and materials.",
+                "requirements": [
+                    "Strong English writing skills",
+                    "Experience in content creation",
+                    "Knowledge of curriculum design",
+                    "Video script writing",
+                    "Basic SEO knowledge"
+                ]
+            }
+        ]
+    }
+]

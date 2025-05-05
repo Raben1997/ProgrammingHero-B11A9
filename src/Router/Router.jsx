@@ -1,0 +1,38 @@
+import { createBrowserRouter } from "react-router";
+import Home from "../Pages/Home";
+import Root from "../Pages/Root";
+import NotFound from "../Pages/NotFound";
+import Login from "../component/Login/Login";
+import Register from "../component/Register/Register";
+import ForgotPassword from "../component/ForgotPassword/ForgotPassword";
+
+
+export const router = createBrowserRouter([
+    {
+        path: "/",
+        element: <Root></Root>,
+        children : [
+            {
+                index : true,
+                element : <Home></Home>
+            },
+            {
+                path : "/login",
+                element : <Login></Login>
+            },
+            {
+                path : "/register",
+                element : <Register></Register>
+            },
+            {
+                path : "/forgot-password",
+                element : <ForgotPassword></ForgotPassword>
+            },
+            {
+                path : "*",
+                element : <NotFound></NotFound>
+            }
+        ]
+    },
+]);
+
