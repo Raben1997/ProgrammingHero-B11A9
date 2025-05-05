@@ -1,16 +1,29 @@
-import React, { createContext } from 'react';
-import { createUserWithEmailAndPassword, updateProfile } from "firebase/auth";
+import React, { createContext, useEffect, useState } from 'react';
+import { createUserWithEmailAndPassword, GoogleAuthProvider, onAuthStateChanged, sendEmailVerification, sendPasswordResetEmail, signInWithEmailAndPassword, signInWithPopup, signOut, updateProfile } from "firebase/auth";
 import { auth } from '../firebase/firebase.config';
 import { toast } from 'react-toastify';
 
 export const ContextData = createContext();
- 
+
 
 const AuthProvider = ({ children }) => {
 
+    const [user, setUser] = useState(null);
 
     const handleSignUp = (name, photourl, email, password, confirm_password, termcheck, navigate) => {
-        
+
+        if (!name) {
+            toast.error("Name is required.");
+            return;
+        } else if (!photourl) {
+            toast.error("Photo URL is required.");
+            return;
+        } else if (!email) {
+            toast.error("Email is required.");
+            return;
+        }
+
+
         if (password !== confirm_password) {
             toast.error("Password and Confirm Password do not match.");
             return;
@@ -30,36 +43,127 @@ const AuthProvider = ({ children }) => {
 
         createUserWithEmailAndPassword(auth, email, password)
             .then((result) => {
-
                 updateProfile(auth.currentUser, {
                     displayName: name,
                     photoURL: photourl
                 }).then(() => {
-                    toast.success(`${name} — Your account was created successfully!`);
-                    console.log(result.user);
-                    navigate("/");
+                    sendEmailVerification(user)
+                        .then(() => {
+                            toast.success(`${name} — Account created! Please check your email to verify.`);
+                            setUser(result.user);
+                            navigate("/");
+                        })
+                        .catch(() => {
+                            toast.error("Verification email failed to send.");
+                        });
                 }).catch(() => {
                     toast.error("Account created but failed to update profile.");
                 });
-
             })
             .catch((error) => {
-                console.log(error);
+                console.log(error.message);
                 toast.error("Something went wrong. Please try again.");
-
             });
+    }
+
+    const handleSignIn = (email, password, navigate) => {
+
+        if (!email) {
+            toast.error("Email is required.");
+            return;
+        } else if (!password) {
+            toast.error("Password is required.");
+            return;
+        }
 
 
+
+        signInWithEmailAndPassword(auth, email, password)
+            .then((result) => {
+                // if (!result.user.emailVerified) {
+                //     toast.success("Please verify your email to complete the login process.");
+                // } else {
+                //     toast.success(`${result.user.displayName || "User"} — Logged in successfully!`);
+                //     setUser(result.user);
+                //     navigate("/");
+                // }
+                toast.success(`${result.user.displayName || "User"} — Logged in successfully!`);
+                setUser(result.user);
+                navigate("/");
+            })
+            .catch((error) => {
+                console.log(error.message);
+                toast.error("Invalid Email and Password");
+            });
+    }
+
+    const handleSignInWithGoogle = (navigate) => {
+        const provider = new GoogleAuthProvider();
+        signInWithPopup(auth, provider)
+            .then((result) => {
+                toast.success(`${result.user.displayName || "User"} — Logged in successfully!`);
+                setUser(result.user);
+                navigate("/");
+            }).catch((error) => {
+                console.log(error.message);
+                toast.error("Something went wrong. Please try again.");
+            });
 
     }
 
+    const handleSignOut = (navigate) => {
+        signOut(auth).then(() => {
+            setUser(null);
+            toast.success("Logged out successfully!");
+            navigate("/");
+        }).catch((error) => {
+            console.log(error.message);
+            toast.error("Something went wrong. Please try again.");
+        });
+    }
 
+    const handleForgotPassword = (email) => {
+        if (!email) {
+            toast.error("Email is required.");
+            return;
+        }
+        sendPasswordResetEmail(auth, email)
+            .then(() => {
+                toast.success("Password reset email sent. Please check your inbox.");
+            })
+            .catch((error) => {
+                console.log(error.message);
+                toast.error("Something went wrong. Please try again.");
+            });
 
+    }
 
 
     const ContextValue = {
-        handleSignUp
+        handleSignUp,
+        handleSignIn,
+        handleSignInWithGoogle,
+        handleSignOut,
+        handleForgotPassword,
+        user,
+        setUser,
     }
+
+    useEffect(() => {
+
+        const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
+            setUser(currentUser);
+        });
+
+        return () => {
+            unsubscribe();
+        }
+
+    }, [])
+
+    console.log(user);
+
+
     return <ContextData value={ContextValue}>{children}</ContextData>;
 };
 

@@ -5,6 +5,8 @@ import NotFound from "../Pages/NotFound";
 import Login from "../component/Login/Login";
 import Register from "../component/Register/Register";
 import ForgotPassword from "../component/ForgotPassword/ForgotPassword";
+import MyProfile from "../Pages/MyProfile";
+import PrivateRouter from "./PrivateRouter";
 
 
 export const router = createBrowserRouter([
@@ -27,6 +29,10 @@ export const router = createBrowserRouter([
             {
                 path : "/forgot-password",
                 element : <ForgotPassword></ForgotPassword>
+            },
+            {
+                path : "/my-profile",
+                element : <PrivateRouter><MyProfile></MyProfile></PrivateRouter>
             },
             {
                 path : "*",

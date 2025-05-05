@@ -1,20 +1,26 @@
-import React from 'react';
-import { NavLink } from 'react-router';
+import React, { useContext } from 'react';
+import { Link, NavLink, useNavigate } from 'react-router';
 import logo from '../../assets/images/logo.png';
+import { ContextData } from '../../Provider/AuthProvider';
 
 
 export const links = <>
     <li><NavLink to={"/"}>Home</NavLink></li>
     <li><NavLink to={"/about"}>About</NavLink></li>
     <li><NavLink to={"/job-listings"}>Job Listings</NavLink></li>
-    <li><NavLink to={"/login"}>Login</NavLink></li>
-    <li><NavLink to={"/register"}>Register</NavLink></li>
-    <li><NavLink to={"/contact"}>Contact</NavLink></li>
-    <li><NavLink to={"/a"}>Not Found</NavLink></li>
 </>;
 
 
 const Navbar = () => {
+
+    const navigate = useNavigate();
+
+    const { handleSignOut, user } = useContext(ContextData);
+
+    const handleLogout = () => {
+        handleSignOut(navigate);
+    }
+
     return (
         <header className='bg-base-100 py-2'>
             <div className='container-box'>
@@ -28,22 +34,34 @@ const Navbar = () => {
                                 {links}
                             </ul>
                         </div>
-                        <div className="dropdown dropdown-end">
-                            <div tabIndex={0} role="button" className="btn btn-ghost btn-circle avatar border-0">
-                                <div className="w-10 rounded-full">
-                                    <img
-                                        alt="Tailwind CSS Navbar component"
-                                        src="https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp" />
+                        {
+                            user ? <>
+                                <ul className="menu menu-horizontal px-1 lg:gap-x-2">
+                                    <li><NavLink to={"/my-profile"}>My Profile</NavLink></li>
+                                    <li><a onClick={handleLogout}>Logout</a></li>
+                                </ul>
+                                <div className="dropdown dropdown-end">
+                                    <div tabIndex={0} role="button" className="btn btn-ghost btn-circle avatar border-0">
+                                        <div className="w-10 rounded-full">
+                                            <img
+                                                alt="Profile Image"
+                                                src={user.photoURL} />
+                                        </div>
+                                    </div>
+                                    {/* <ul
+                                        tabIndex={0}
+                                        className="menu menu-sm dropdown-content rounded-box z-1 mt-3 w-52 p-2 shadow bg-primary text-white">
+                                        <li><NavLink to={"/my-profile"}>My Profile</NavLink></li>
+                                        <li><a onClick={handleLogout}>Logout</a></li>
+                                    </ul> */}
                                 </div>
-                            </div>
-                            <ul
-                                tabIndex={0}
-                                className="menu menu-sm dropdown-content rounded-box z-1 mt-3 w-52 p-2 shadow bg-primary text-white">
-                                <li><a>Profile</a></li>
-                                <li><a>Settings</a></li>
-                                <li><a>Logout</a></li>
-                            </ul>
-                        </div>
+                            </> : <>
+                                <ul className="menu menu-horizontal px-1 lg:gap-x-2">
+                                    <li><NavLink to={"/login"}>Login</NavLink></li>
+                                    <li><NavLink to={"/register"}>Register</NavLink></li>
+                                </ul>
+                            </>
+                        }
                         <div className="dropdown dropdown-end">
                             <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden !p-0 !bg-none">
                                 <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>

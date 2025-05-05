@@ -1,5 +1,6 @@
 import React from 'react';
 
+
 const SingleCompany = ({company}) => {
     // console.log(company);
     const {name,logo,location} = company;
