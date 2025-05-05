@@ -1,6 +1,7 @@
 import React, { useContext } from 'react';
 import { ContextData } from '../Provider/AuthProvider';
 import { Link } from 'react-router';
+import { Helmet } from 'react-helmet';
 
 const MyProfile = () => {
 
@@ -10,6 +11,9 @@ const MyProfile = () => {
 
     return (
         <div className='py-8 md:py-12 lg:py-16 xl:py-20 bg-base-200'>
+            <Helmet>
+                <title>My Profile</title>
+            </Helmet>
             <div className='container-box'>
                 <div className='max-w-xl mx-auto bg-base-200 p-6 md:p-10 rounded-2xl'>
                     <img className='w-[120px] h-[120px] object-cover mb-4 border border-base-100 rounded-lg' src={photoURL} alt="" />

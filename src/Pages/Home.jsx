@@ -7,6 +7,7 @@ import TopCompanies from '../component/TopCompanies/TopCompanies';
 import { ContextData } from '../Provider/AuthProvider';
 import Counter from '../component/Counter/Counter';
 import Newsletter from '../component/Newsletter/Newsletter';
+import { Helmet } from 'react-helmet';
 
 const Home = () => {
     // const {a} = useContext(AuthContext)
@@ -15,6 +16,9 @@ const Home = () => {
     // console.log(b);
     return (
         <>
+            <Helmet>
+                <title>Home</title>
+            </Helmet>
             <Hero></Hero>
             <HowItWorks></HowItWorks>
             <TopCompanies></TopCompanies>
