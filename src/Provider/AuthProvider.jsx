@@ -138,6 +138,28 @@ const AuthProvider = ({ children }) => {
 
     }
 
+    const handleUpdateProfile = (name, photourl, navigate) => {
+
+        if(!name && !photourl){
+            toast.error("Please provide at least name or photo URL.");
+            return;
+        }
+
+        const newName = name ? name : auth.currentUser.displayName;
+        const newPhotourl = photourl ? photourl : auth.currentUser.photourl;
+
+        updateProfile(auth.currentUser, {
+            displayName: newName, photoURL: newPhotourl,
+        }).then(() => {
+            toast.success("Profile updated successfully!");
+            navigate("/my-profile");
+        }).catch((error) => {
+            console.log(error.message);
+            toast.error("Something went wrong. Please try again.");
+        });
+
+    }
+
 
     const ContextValue = {
         handleSignUp,
@@ -145,6 +167,7 @@ const AuthProvider = ({ children }) => {
         handleSignInWithGoogle,
         handleSignOut,
         handleForgotPassword,
+        handleUpdateProfile,
         user,
         setUser,
     }

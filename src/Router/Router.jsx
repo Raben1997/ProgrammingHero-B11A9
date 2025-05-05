@@ -7,6 +7,7 @@ import Register from "../component/Register/Register";
 import ForgotPassword from "../component/ForgotPassword/ForgotPassword";
 import MyProfile from "../Pages/MyProfile";
 import PrivateRouter from "./PrivateRouter";
+import EditProfile from "../Pages/EditProfile";
 
 
 export const router = createBrowserRouter([
@@ -33,6 +34,10 @@ export const router = createBrowserRouter([
             {
                 path : "/my-profile",
                 element : <PrivateRouter><MyProfile></MyProfile></PrivateRouter>
+            },
+            {
+                path : "/edit-profile",
+                element : <PrivateRouter><EditProfile></EditProfile></PrivateRouter>
             },
             {
                 path : "*",

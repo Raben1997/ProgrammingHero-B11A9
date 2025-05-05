@@ -23,7 +23,7 @@ const ForgotPassword = () => {
                     </div>
                     <div className='flex justify-between items-center'>
                         <button type="submit" className="btn1">Submit</button>
-                        <button type="reset" className="btn2">Reset</button>
+                        <Link target='_blank' to={"https://mail.google.com/"} className='btn2'>Reset</Link>
                     </div>
                 </form>
             </div>
