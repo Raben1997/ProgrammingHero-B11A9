@@ -1,20 +1,49 @@
-Project Name : Job Track
-Description : A simple and user-friendly job portal where users can find and apply for jobs easily.
+# 💼 Job Track
 
-Features :  1. Create an account and build your profile
-            2. Apply to jobs
-            3. Easy and clean user interface
-How It Works : 
-Top Companies : 1. NextGen Web (Mumbai, India)
-                2. SkyNet Solutions (Delhi, India)
-                3. CyberCore Tech (Chennai, India)
-                4. BrightPixel Pvt Ltd (Ahmedabad, India) etc.
-Technologies Used : 1. React.js (Frontend)
-                    2. Tailwind CSS (Styling)
-                    3. Daisy UI (Styling)
-Install dependencies:   1. react-icons
-                        2. react-router
-                        3. react-sweetalert2
-                        4. react-toastify
-                        5. motion etc.
+A simple and user-friendly job portal where users can find and apply for jobs easily.
 
+---
+
+## ✨ Features
+
+1. Create an account and build your profile  
+2. Apply to jobs quickly  
+3. Clean and easy-to-use user interface  
+
+---
+
+## 🚀 How It Works
+
+1. **Create an Account**  
+2. **Search for Jobs**
+3. **Apply Easily**
+4. **Get Notified**
+
+---
+
+## 🏢 Top Companies
+
+- **NextGen Web** – Mumbai, India  
+- **SkyNet Solutions** – Delhi, India  
+- **CyberCore Tech** – Chennai, India  
+- **BrightPixel Pvt Ltd** – Ahmedabad, India  
+- And more...
+
+---
+
+## 🛠️ Technologies Used
+
+- **React.js** – Frontend Framework  
+- **Tailwind CSS** – Styling  
+- **Daisy UI** – Pre-built UI Components  
+
+---
+
+## 📦 Dependencies
+
+- `react-icons`  
+- `react-router`  
+- `react-sweetalert2`  
+- `react-toastify`  
+- `framer-motion` 
+- And more... 
