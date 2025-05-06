@@ -25,7 +25,7 @@ const Navbar = () => {
             <div className='container-box'>
                 <div className="navbar !p-0">
                     <div className="flex-1">
-                        <img className='max-w-20' src={logo} alt="" />
+                        <img className='max-w-14 md:max-w-20' src={logo} alt="" />
                     </div>
                     <div className="flex gap-2 items-center">
                         <div className="navbar-center hidden lg:flex">

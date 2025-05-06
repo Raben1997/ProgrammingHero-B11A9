@@ -4,7 +4,7 @@ import aboutImg from '../../assets/images/about.jpg'
 
 const About = () => {
     return (
-        <div className='text-center py-8 md:py-12 lg:py-16 xl:py-20'>
+        <div className='md:text-center py-8 md:py-12 lg:py-16 xl:py-20'>
             <div className='container-box'>
                 <div className='md:max-w-3xl mx-auto'>
                     <img className='mb-5 mx-auto' src={aboutImg} alt="" />
