@@ -52,4 +52,4 @@ A simple and user-friendly job portal where users can find and apply for jobs ea
 
 ## 🌐 Live URL
 
-[Click here to view the live project](https://your-live-site-url.com)
+[Click here to view the live project](https://job-track-5ebdc.web.app/)

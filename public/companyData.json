@@ -8,19 +8,35 @@
         "industry": "Software Development",
         "jobs": [
             {
-                "id": "job-001",
+                "id": "job-01-1",
                 "title": "Frontend Developer",
                 "bannerImage": "https://i.ibb.co/6JJ5NKN2/360-F-308823955-XTMT8-TNKm-OYn-PEwm-Emfnskg-Nq-Qv3h-QE5.jpg",
-                "location": "Remote",
-                "salary": "$60,000 - $80,000",
+                "location": "London, UK",
+                "salary": "$114k - $160k",
                 "jobType": "Full-time",
-                "description": "Develop interactive UI using modern frameworks.",
+                "description": "This is a brief job description for the given position.",
                 "requirements": [
-                    "Proficient in HTML, CSS, and JavaScript",
-                    "Experience with React or Vue.js",
+                    "Experience with Node.js and Express",
+                    "Strong communication skills",
+                    "Agile development experience",
+                    "Knowledge of MongoDB or MySQL",
+                    "Experience with React or Vue.js"
+                ]
+            },
+            {
+                "id": "job-01-2",
+                "title": "Frontend Developer",
+                "bannerImage": "https://i.ibb.co/mCJy8jFs/c49eb886409381-5d987e6142e5f.png",
+                "location": "Remote",
+                "salary": "$51k - $121k",
+                "jobType": "Part-time",
+                "description": "This is a brief job description for the given position.",
+                "requirements": [
                     "Familiarity with RESTful APIs",
-                    "Good understanding of responsive design",
-                    "Excellent problem-solving skills"
+                    "Experience with React or Vue.js",
+                    "Version control using Git",
+                    "Strong communication skills",
+                    "Agile development experience"
                 ]
             }
         ]
@@ -34,19 +50,51 @@
         "industry": "Software Development",
         "jobs": [
             {
-                "id": "job-002",
-                "title": "Backend Developer",
+                "id": "job-02-1",
+                "title": "Full Stack Developer",
                 "bannerImage": "https://i.ibb.co/gM7wz1GF/back-end-development-banner-concept-260nw-422011339.webp",
-                "location": "Remote",
-                "salary": "$70,000 - $90,000",
-                "jobType": "Full-time",
-                "description": "Build scalable backend systems using Node.js.",
+                "location": "New York, USA",
+                "salary": "$103k - $131k",
+                "jobType": "Internship",
+                "description": "This is a brief job description for the given position.",
                 "requirements": [
-                    "Experience in Node.js and Express",
-                    "Understanding of MongoDB and SQL",
-                    "Knowledge of authentication and security",
-                    "REST API design and implementation",
-                    "Debugging and performance optimization"
+                    "Familiarity with RESTful APIs",
+                    "Experience with Node.js and Express",
+                    "Knowledge of MongoDB or MySQL",
+                    "Version control using Git",
+                    "Strong communication skills"
+                ]
+            },
+            {
+                "id": "job-02-2",
+                "title": "DevOps Engineer",
+                "bannerImage": "https://i.ibb.co/ppy8tDh/ios-developers.webp",
+                "location": "New York, USA",
+                "salary": "$102k - $126k",
+                "jobType": "Contract",
+                "description": "This is a brief job description for the given position.",
+                "requirements": [
+                    "Good understanding of responsive design",
+                    "Proficient in HTML, CSS, and JavaScript",
+                    "Knowledge of MongoDB or MySQL",
+                    "Experience with Node.js and Express",
+                    "Version control using Git"
+                ]
+            },
+            {
+                "id": "job-02-3",
+                "title": "Frontend Developer",
+                "bannerImage": "https://i.ibb.co/6JJ5NKN2/360-F-308823955-XTMT8-TNKm-OYn-PEwm-Emfnskg-Nq-Qv3h-QE5.jpg",
+                "location": "New York, USA",
+                "salary": "$96k - $176k",
+                "jobType": "Part-time",
+                "description": "This is a brief job description for the given position.",
+                "requirements": [
+                    "Strong communication skills",
+                    "Version control using Git",
+                    "Agile development experience",
+                    "Good understanding of responsive design",
+                    "Familiarity with RESTful APIs"
                 ]
             }
         ]
@@ -60,19 +108,51 @@
         "industry": "Software Development",
         "jobs": [
             {
-                "id": "job-003",
-                "title": "UI/UX Designer",
+                "id": "job-03-1",
+                "title": "Full Stack Developer",
                 "bannerImage": "https://i.ibb.co/mCJy8jFs/c49eb886409381-5d987e6142e5f.png",
-                "location": "Remote",
-                "salary": "$50,000 - $70,000",
-                "jobType": "Full-time",
-                "description": "Design user-friendly interfaces and experiences.",
+                "location": "Berlin, Germany",
+                "salary": "$114k - $191k",
+                "jobType": "Contract",
+                "description": "This is a brief job description for the given position.",
                 "requirements": [
-                    "Experience with Figma or Adobe XD",
-                    "Understanding of user-centered design",
-                    "Ability to create wireframes and prototypes",
-                    "Collaboration with developers",
-                    "Attention to detail"
+                    "Knowledge of MongoDB or MySQL",
+                    "Experience with Node.js and Express",
+                    "Agile development experience",
+                    "Good understanding of responsive design",
+                    "Experience with React or Vue.js"
+                ]
+            },
+            {
+                "id": "job-03-2",
+                "title": "Full Stack Developer",
+                "bannerImage": "https://i.ibb.co/HTjpxx6G/1711527974564.jpg",
+                "location": "Berlin, Germany",
+                "salary": "$79k - $160k",
+                "jobType": "Internship",
+                "description": "This is a brief job description for the given position.",
+                "requirements": [
+                    "Good understanding of responsive design",
+                    "Experience with Node.js and Express",
+                    "Knowledge of MongoDB or MySQL",
+                    "Strong communication skills",
+                    "Experience with React or Vue.js"
+                ]
+            },
+            {
+                "id": "job-03-3",
+                "title": "Full Stack Developer",
+                "bannerImage": "https://i.ibb.co/6JJ5NKN2/360-F-308823955-XTMT8-TNKm-OYn-PEwm-Emfnskg-Nq-Qv3h-QE5.jpg",
+                "location": "London, UK",
+                "salary": "$53k - $184k",
+                "jobType": "Part-time",
+                "description": "This is a brief job description for the given position.",
+                "requirements": [
+                    "Knowledge of MongoDB or MySQL",
+                    "Experience with Node.js and Express",
+                    "Version control using Git",
+                    "Familiarity with RESTful APIs",
+                    "Strong communication skills"
                 ]
             }
         ]
@@ -86,19 +166,51 @@
         "industry": "Software Development",
         "jobs": [
             {
-                "id": "job-004",
-                "title": "Full Stack Developer",
+                "id": "job-04-1",
+                "title": "UI/UX Designer",
                 "bannerImage": "https://i.ibb.co/FCtgcQT/web-development-banner-icon-business-260nw-1812243436.webp",
                 "location": "Remote",
-                "salary": "$75,000 - $95,000",
-                "jobType": "Full-time",
-                "description": "Work on both frontend and backend technologies.",
+                "salary": "$70k - $124k",
+                "jobType": "Contract",
+                "description": "This is a brief job description for the given position.",
                 "requirements": [
-                    "React.js and Node.js experience",
-                    "MongoDB and PostgreSQL knowledge",
-                    "REST and GraphQL API integration",
-                    "Version control with Git",
-                    "Deployment on cloud platforms"
+                    "Experience with Node.js and Express",
+                    "Knowledge of MongoDB or MySQL",
+                    "Good understanding of responsive design",
+                    "Strong communication skills",
+                    "Proficient in HTML, CSS, and JavaScript"
+                ]
+            },
+            {
+                "id": "job-04-2",
+                "title": "Full Stack Developer",
+                "bannerImage": "https://i.ibb.co/ppy8tDh/ios-developers.webp",
+                "location": "Remote",
+                "salary": "$60k - $159k",
+                "jobType": "Part-time",
+                "description": "This is a brief job description for the given position.",
+                "requirements": [
+                    "Knowledge of MongoDB or MySQL",
+                    "Agile development experience",
+                    "Experience with React or Vue.js",
+                    "Good understanding of responsive design",
+                    "Excellent problem-solving skills"
+                ]
+            },
+            {
+                "id": "job-04-3",
+                "title": "Full Stack Developer",
+                "bannerImage": "https://i.ibb.co/ppy8tDh/ios-developers.webp",
+                "location": "New York, USA",
+                "salary": "$120k - $155k",
+                "jobType": "Full-time",
+                "description": "This is a brief job description for the given position.",
+                "requirements": [
+                    "Experience with React or Vue.js",
+                    "Agile development experience",
+                    "Familiarity with RESTful APIs",
+                    "Version control using Git",
+                    "Proficient in HTML, CSS, and JavaScript"
                 ]
             }
         ]
@@ -138,19 +250,35 @@
         "industry": "Software Development",
         "jobs": [
             {
-                "id": "job-006",
-                "title": "Mobile App Developer",
+                "id": "job-06-1",
+                "title": "UI/UX Designer",
                 "bannerImage": "https://i.ibb.co/4wtrxqRc/app-development-banner-33099-1720.jpg",
-                "location": "Remote",
-                "salary": "$65,000 - $85,000",
-                "jobType": "Full-time",
-                "description": "Build cross-platform apps using Flutter.",
+                "location": "London, UK",
+                "salary": "$106k - $155k",
+                "jobType": "Part-time",
+                "description": "This is a brief job description for the given position.",
                 "requirements": [
-                    "Proficiency in Flutter and Dart",
-                    "Experience with mobile APIs",
-                    "App store deployment experience",
-                    "Strong UI/UX design sense",
-                    "Debugging mobile applications"
+                    "Proficient in HTML, CSS, and JavaScript",
+                    "Agile development experience",
+                    "Experience with Node.js and Express",
+                    "Excellent problem-solving skills",
+                    "Strong communication skills"
+                ]
+            },
+            {
+                "id": "job-06-2",
+                "title": "Frontend Developer",
+                "bannerImage": "https://i.ibb.co/mCJy8jFs/c49eb886409381-5d987e6142e5f.png",
+                "location": "New York, USA",
+                "salary": "$87k - $164k",
+                "jobType": "Full-time",
+                "description": "This is a brief job description for the given position.",
+                "requirements": [
+                    "Experience with Node.js and Express",
+                    "Strong communication skills",
+                    "Knowledge of MongoDB or MySQL",
+                    "Proficient in HTML, CSS, and JavaScript",
+                    "Excellent problem-solving skills"
                 ]
             }
         ]
@@ -164,19 +292,35 @@
         "industry": "Cybersecurity",
         "jobs": [
             {
-                "id": "job-007",
-                "title": "Security Analyst",
-                "bannerImage": "https://i.ibb.co/Fb0k2prG/corporate-investigator-touching-security-analyst-260nw-375480721.webp",
-                "location": "Remote",
-                "salary": "$70,000 - $90,000",
-                "jobType": "Full-time",
-                "description": "Monitor and secure web applications.",
+                "id": "job-07-1",
+                "title": "DevOps Engineer",
+                "bannerImage": "https://i.ibb.co/S4qRhY7K/download.jpg",
+                "location": "Bangalore, India",
+                "salary": "$73k - $170k",
+                "jobType": "Part-time",
+                "description": "This is a brief job description for the given position.",
                 "requirements": [
-                    "Knowledge of OWASP top 10",
-                    "Penetration testing experience",
-                    "SIEM tools usage",
-                    "Security compliance standards",
-                    "Incident response handling"
+                    "Good understanding of responsive design",
+                    "Agile development experience",
+                    "Familiarity with RESTful APIs",
+                    "Experience with React or Vue.js",
+                    "Proficient in HTML, CSS, and JavaScript"
+                ]
+            },
+            {
+                "id": "job-07-2",
+                "title": "DevOps Engineer",
+                "bannerImage": "https://i.ibb.co/Fb0k2prG/corporate-investigator-touching-security-analyst-260nw-375480721.webp",
+                "location": "Berlin, Germany",
+                "salary": "$112k - $178k",
+                "jobType": "Full-time",
+                "description": "This is a brief job description for the given position.",
+                "requirements": [
+                    "Experience with Node.js and Express",
+                    "Proficient in HTML, CSS, and JavaScript",
+                    "Excellent problem-solving skills",
+                    "Agile development experience",
+                    "Good understanding of responsive design"
                 ]
             }
         ]
@@ -190,19 +334,51 @@
         "industry": "Software Development",
         "jobs": [
             {
-                "id": "job-008",
-                "title": "QA Engineer",
+                "id": "job-08-1",
+                "title": "UI/UX Designer",
                 "bannerImage": "https://i.ibb.co/HTjpxx6G/1711527974564.jpg",
-                "location": "Remote",
-                "salary": "$55,000 - $70,000",
-                "jobType": "Full-time",
-                "description": "Test and ensure software quality.",
+                "location": "New York, USA",
+                "salary": "$73k - $157k",
+                "jobType": "Contract",
+                "description": "This is a brief job description for the given position.",
                 "requirements": [
-                    "Manual and automation testing",
-                    "Selenium or Cypress knowledge",
-                    "Bug tracking tools like JIRA",
-                    "Test case writing",
-                    "Cross-browser compatibility"
+                    "Version control using Git",
+                    "Agile development experience",
+                    "Familiarity with RESTful APIs",
+                    "Experience with Node.js and Express",
+                    "Experience with React or Vue.js"
+                ]
+            },
+            {
+                "id": "job-08-2",
+                "title": "Full Stack Developer",
+                "bannerImage": "https://i.ibb.co/pS8pYhX/360-F-512045284-gsb-Cu75oyq-Ho59-Mcc-Blt-Je0s-JRck1-PPa.jpg",
+                "location": "Berlin, Germany",
+                "salary": "$88k - $160k",
+                "jobType": "Full-time",
+                "description": "This is a brief job description for the given position.",
+                "requirements": [
+                    "Strong communication skills",
+                    "Version control using Git",
+                    "Proficient in HTML, CSS, and JavaScript",
+                    "Excellent problem-solving skills",
+                    "Knowledge of MongoDB or MySQL"
+                ]
+            },
+            {
+                "id": "job-08-3",
+                "title": "DevOps Engineer",
+                "bannerImage": "https://i.ibb.co/RT3m0VjJ/AI-data-engineer.png",
+                "location": "London, UK",
+                "salary": "$90k - $161k",
+                "jobType": "Full-time",
+                "description": "This is a brief job description for the given position.",
+                "requirements": [
+                    "Familiarity with RESTful APIs",
+                    "Version control using Git",
+                    "Experience with Node.js and Express",
+                    "Knowledge of MongoDB or MySQL",
+                    "Proficient in HTML, CSS, and JavaScript"
                 ]
             }
         ]
@@ -242,19 +418,51 @@
         "industry": "Software Development",
         "jobs": [
             {
-                "id": "job-010",
-                "title": "Data Scientist",
+                "id": "job-10-1",
+                "title": "Full Stack Developer",
                 "bannerImage": "https://i.ibb.co/q3SQtYfR/230532-0-20234000-1738134950-data-science-classes-100682563-orig.webp",
-                "location": "Remote",
-                "salary": "$90,000 - $120,000",
-                "jobType": "Full-time",
-                "description": "Analyze and model data for insights.",
+                "location": "Berlin, Germany",
+                "salary": "$75k - $158k",
+                "jobType": "Internship",
+                "description": "This is a brief job description for the given position.",
                 "requirements": [
-                    "Python and data libraries (Pandas, NumPy)",
-                    "Machine Learning with Scikit-learn",
-                    "SQL and NoSQL databases",
-                    "Data visualization with Tableau",
-                    "Statistical analysis skills"
+                    "Familiarity with RESTful APIs",
+                    "Knowledge of MongoDB or MySQL",
+                    "Strong communication skills",
+                    "Version control using Git",
+                    "Experience with React or Vue.js"
+                ]
+            },
+            {
+                "id": "job-10-2",
+                "title": "Full Stack Developer",
+                "bannerImage": "https://i.ibb.co/mCJy8jFs/c49eb886409381-5d987e6142e5f.png",
+                "location": "Bangalore, India",
+                "salary": "$61k - $179k",
+                "jobType": "Contract",
+                "description": "This is a brief job description for the given position.",
+                "requirements": [
+                    "Excellent problem-solving skills",
+                    "Knowledge of MongoDB or MySQL",
+                    "Good understanding of responsive design",
+                    "Familiarity with RESTful APIs",
+                    "Agile development experience"
+                ]
+            },
+            {
+                "id": "job-10-3",
+                "title": "DevOps Engineer",
+                "bannerImage": "https://i.ibb.co/RT3m0VjJ/AI-data-engineer.png",
+                "location": "Berlin, Germany",
+                "salary": "$59k - $173k",
+                "jobType": "Contract",
+                "description": "This is a brief job description for the given position.",
+                "requirements": [
+                    "Proficient in HTML, CSS, and JavaScript",
+                    "Familiarity with RESTful APIs",
+                    "Good understanding of responsive design",
+                    "Knowledge of MongoDB or MySQL",
+                    "Agile development experience"
                 ]
             }
         ]
@@ -268,19 +476,35 @@
         "industry": "AI & ML",
         "jobs": [
             {
-                "id": "job-011",
-                "title": "AI Engineer",
+                "id": "job-11-1",
+                "title": "DevOps Engineer",
                 "bannerImage": "https://i.ibb.co/RT3m0VjJ/AI-data-engineer.png",
-                "location": "Remote",
-                "salary": "$100,000 - $130,000",
-                "jobType": "Full-time",
-                "description": "Develop AI models and systems.",
+                "location": "New York, USA",
+                "salary": "$72k - $192k",
+                "jobType": "Contract",
+                "description": "This is a brief job description for the given position.",
                 "requirements": [
-                    "TensorFlow or PyTorch knowledge",
-                    "Model training and evaluation",
-                    "Experience with NLP or CV",
-                    "Cloud deployment of models",
-                    "Research and innovation mindset"
+                    "Strong communication skills",
+                    "Good understanding of responsive design",
+                    "Agile development experience",
+                    "Version control using Git",
+                    "Familiarity with RESTful APIs"
+                ]
+            },
+            {
+                "id": "job-11-2",
+                "title": "DevOps Engineer",
+                "bannerImage": "https://i.ibb.co/pS8pYhX/360-F-512045284-gsb-Cu75oyq-Ho59-Mcc-Blt-Je0s-JRck1-PPa.jpg",
+                "location": "New York, USA",
+                "salary": "$98k - $154k",
+                "jobType": "Contract",
+                "description": "This is a brief job description for the given position.",
+                "requirements": [
+                    "Familiarity with RESTful APIs",
+                    "Agile development experience",
+                    "Strong communication skills",
+                    "Version control using Git",
+                    "Experience with Node.js and Express"
                 ]
             }
         ]
@@ -346,19 +570,35 @@
         "industry": "IT Services",
         "jobs": [
             {
-                "id": "job-014",
-                "title": "Technical Support Engineer",
+                "id": "job-14-1",
+                "title": "Full Stack Developer",
                 "bannerImage": "https://i.ibb.co/S4qRhY7K/download.jpg",
-                "location": "Surat, India",
-                "salary": "$45,000 - $60,000",
-                "jobType": "Hybrid",
-                "description": "Provide technical assistance to clients.",
+                "location": "London, UK",
+                "salary": "$53k - $137k",
+                "jobType": "Contract",
+                "description": "This is a brief job description for the given position.",
                 "requirements": [
-                    "Good communication skills",
-                    "Problem-solving attitude",
-                    "Familiarity with Windows/Linux",
-                    "Ticketing system experience",
-                    "Basic networking knowledge"
+                    "Excellent problem-solving skills",
+                    "Version control using Git",
+                    "Proficient in HTML, CSS, and JavaScript",
+                    "Agile development experience",
+                    "Familiarity with RESTful APIs"
+                ]
+            },
+            {
+                "id": "job-14-2",
+                "title": "Full Stack Developer",
+                "bannerImage": "https://i.ibb.co/Fb0k2prG/corporate-investigator-touching-security-analyst-260nw-375480721.webp",
+                "location": "London, UK",
+                "salary": "$97k - $175k",
+                "jobType": "Part-time",
+                "description": "This is a brief job description for the given position.",
+                "requirements": [
+                    "Strong communication skills",
+                    "Proficient in HTML, CSS, and JavaScript",
+                    "Familiarity with RESTful APIs",
+                    "Knowledge of MongoDB or MySQL",
+                    "Good understanding of responsive design"
                 ]
             }
         ]
@@ -372,19 +612,35 @@
         "industry": "EdTech",
         "jobs": [
             {
-                "id": "job-015",
-                "title": "Content Developer",
+                "id": "job-15-1",
+                "title": "UI/UX Designer",
                 "bannerImage": "https://i.ibb.co/BVgYrKHf/mindmatrix-inc-cover.jpg",
                 "location": "Remote",
-                "salary": "$50,000 - $65,000",
-                "jobType": "Full-time",
-                "description": "Create educational content and materials.",
+                "salary": "$80k - $122k",
+                "jobType": "Part-time",
+                "description": "This is a brief job description for the given position.",
                 "requirements": [
-                    "Strong English writing skills",
-                    "Experience in content creation",
-                    "Knowledge of curriculum design",
-                    "Video script writing",
-                    "Basic SEO knowledge"
+                    "Good understanding of responsive design",
+                    "Familiarity with RESTful APIs",
+                    "Excellent problem-solving skills",
+                    "Strong communication skills",
+                    "Experience with Node.js and Express"
+                ]
+            },
+            {
+                "id": "job-15-2",
+                "title": "Backend Developer",
+                "bannerImage": "https://i.ibb.co/HTjpxx6G/1711527974564.jpg",
+                "location": "New York, USA",
+                "salary": "$115k - $137k",
+                "jobType": "Contract",
+                "description": "This is a brief job description for the given position.",
+                "requirements": [
+                    "Strong communication skills",
+                    "Knowledge of MongoDB or MySQL",
+                    "Proficient in HTML, CSS, and JavaScript",
+                    "Experience with React or Vue.js",
+                    "Version control using Git"
                 ]
             }
         ]

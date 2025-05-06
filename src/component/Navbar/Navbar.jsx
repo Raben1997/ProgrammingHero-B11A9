@@ -36,10 +36,13 @@ const Navbar = () => {
                         {
                             user ? <>
                                 <ul className="menu menu-horizontal px-1 lg:gap-x-2">
-                                    <li><NavLink to={"/my-profile"}>My Profile</NavLink></li>
+                                    {/* <li><NavLink to={"/my-profile"}>My Profile</NavLink></li> */}
                                     <li><a onClick={handleLogout}>Logout</a></li>
                                 </ul>
-                                <div className="dropdown dropdown-end">
+                                <div onClick={() => navigate("/my-profile")}  className="w-10 h-10 rounded-full overflow-hidden cursor-pointer">
+                                    <img className='w-full h-full object-cover' alt="Profile Image" src={user.photoURL} />
+                                </div>
+                                {/* <div className="dropdown dropdown-end">
                                     <div tabIndex={0} role="button" className="btn btn-ghost btn-circle avatar border-0">
                                         <div className="w-10 rounded-full">
                                             <img
@@ -47,13 +50,13 @@ const Navbar = () => {
                                                 src={user.photoURL} />
                                         </div>
                                     </div>
-                                    {/* <ul
+                                    <ul
                                         tabIndex={0}
                                         className="menu menu-sm dropdown-content rounded-box z-1 mt-3 w-52 p-2 shadow bg-primary text-white">
                                         <li><NavLink to={"/my-profile"}>My Profile</NavLink></li>
                                         <li><a onClick={handleLogout}>Logout</a></li>
-                                    </ul> */}
-                                </div>
+                                    </ul>
+                                </div> */}
                             </> : <>
                                 <ul className="menu menu-horizontal px-1 lg:gap-x-2">
                                     <li><NavLink to={"/login"}>Login</NavLink></li>

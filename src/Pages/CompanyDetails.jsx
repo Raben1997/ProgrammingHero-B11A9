@@ -25,8 +25,8 @@ const CompanyDetails = () => {
                         <div className='grid grid-cols-1 gap-5'>
                             {
                                 jobs.map((job, index) =>
-                                    <div key={job.id} className='border border-primary rounded-lg overflow-hidden'>
-                                        <img className='w-full h-auto object-cover' src={job.bannerImage} alt="" />
+                                    <div key={job.id} className='border border-primary rounded-lg overflow-hidden md:flex'>
+                                        <img className='w-full h-auto object-cover md:max-w-3xs' src={job.bannerImage} alt="" />
                                         <div className='p-4 md:6 lg:8'>
                                             <h5 className='pb-1 md:pb-2 lg:pb-3'>Job Title : {job.title}</h5>
                                             <p className='pb-2'>Job Description : {job.description}</p>
@@ -39,11 +39,11 @@ const CompanyDetails = () => {
                                                     <p className='pb-2'><b>Job Type</b> : {job.jobType}</p>
                                                     <p className='pb-2'><b>Job Location</b> : {job.location}</p>
                                                     <p className='pb-2'><b>Job Salary</b> : {job.salary}</p>
-                                                    <p className='pb-2'><b className='pb-2 inline-block'>Requirements</b> :
+                                                    <div className='pb-2'><b className='pb-2 inline-block'>Requirements</b> :
                                                         <ul className='pb-5'>
                                                             {job.requirements.map((requirement, index) => <li key={index} className='pl-5'>{index + 1}. {requirement}</li>)}
                                                         </ul>
-                                                    </p>
+                                                    </div>
                                                     <div className="modal-action">
                                                         <Link target='_blank' to={`${company.website}`} className="btn1">Apply Now</Link>
                                                         <form method="dialog">
