@@ -47,3 +47,9 @@ A simple and user-friendly job portal where users can find and apply for jobs ea
 - `react-toastify`  
 - `framer-motion` 
 - And more... 
+
+---
+
+## 🌐 Live URL
+
+[Click here to view the live project](https://your-live-site-url.com)
