@@ -11,6 +11,7 @@ import EditProfile from "../Pages/EditProfile";
 import CompanyDetails from "../Pages/CompanyDetails";
 import Loading from "../component/Loading/Loading";
 import CompanyNotFound from "../component/CompanyNotFound/CompanyNotFound";
+import AboutUs from "../Pages/AboutUs";
 
 
 export const router = createBrowserRouter([
@@ -57,5 +58,13 @@ export const router = createBrowserRouter([
             }
         ]
     },
+    {
+        path : "/about-us",
+        element : <AboutUs></AboutUs>
+    },
+    {
+        path : "*",
+        element : <NotFound></NotFound>
+    }
 ]);
 

@@ -3,12 +3,12 @@ import { getAuth } from "firebase/auth";
 
 
 const firebaseConfig = {
-  apiKey: "AIzaSyCMgW6NFtiRFN_gnO5GJb9PrSRc1QL0S4o",
-  authDomain: "job-track-5ebdc.firebaseapp.com",
-  projectId: "job-track-5ebdc",
-  storageBucket: "job-track-5ebdc.firebasestorage.app",
-  messagingSenderId: "154924212235",
-  appId: "1:154924212235:web:d53725a4067f5bce37270e"
+  apiKey:import.meta.env.VITE_apiKey,
+  authDomain:import.meta.env.VITE_authDomain,
+  projectId:import.meta.env.VITE_projectId,
+  storageBucket:import.meta.env.VITE_storageBucket,
+  messagingSenderId:import.meta.env.VITE_messagingSenderId,
+  appId:import.meta.env.VITE_appId,
 };
 
 

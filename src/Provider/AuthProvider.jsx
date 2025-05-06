@@ -191,7 +191,7 @@ const AuthProvider = ({ children }) => {
         return <Loading></Loading>;
     }
 
-    console.log(user);
+    // console.log(user);
 
 
     return <ContextData value={ContextValue}>{children}</ContextData>;
