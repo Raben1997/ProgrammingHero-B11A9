@@ -8,6 +8,9 @@ import ForgotPassword from "../component/ForgotPassword/ForgotPassword";
 import MyProfile from "../Pages/MyProfile";
 import PrivateRouter from "./PrivateRouter";
 import EditProfile from "../Pages/EditProfile";
+import CompanyDetails from "../Pages/CompanyDetails";
+import Loading from "../component/Loading/Loading";
+import CompanyNotFound from "../component/CompanyNotFound/CompanyNotFound";
 
 
 export const router = createBrowserRouter([
@@ -17,7 +20,16 @@ export const router = createBrowserRouter([
         children : [
             {
                 index : true,
-                element : <Home></Home>
+                element : <Home></Home>,
+                loader : () => fetch("/companydata.json"),
+                hydrateFallbackElement : <Loading></Loading>
+            },
+            {
+                path : "/company-details/:id",
+                element : <CompanyDetails></CompanyDetails>,
+                loader : () => fetch("/companydata.json"),
+                hydrateFallbackElement : <Loading></Loading>,
+                errorElement : <CompanyNotFound></CompanyNotFound>
             },
             {
                 path : "/login",

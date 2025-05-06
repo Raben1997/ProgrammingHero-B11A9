@@ -1,7 +1,6 @@
-import React, { useContext } from 'react';
+import React, { useContext, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router';
 import { ContextData } from '../../Provider/AuthProvider';
-import { Helmet } from 'react-helmet';
 
 
 const Register = () => {
@@ -23,12 +22,12 @@ const Register = () => {
 
     }
 
+    useEffect(() => {
+        document.title = "Register";
+    }, []);
 
     return (
         <div className='py-8 md:py-12 lg:py-16 xl:py-20 max-sm:px-3'>
-            <Helmet>
-                <title>Register</title>
-            </Helmet>
             <div className='max-w-lg mx-auto bg-base-200 p-6 md:p-10 rounded-2xl'>
                 <h3 className='pb-4 md:pb-6 text-primary'>Registration Form</h3>
                 <form onSubmit={handleRegister}>
@@ -37,19 +36,19 @@ const Register = () => {
                         <label htmlFor="floating_first_name" className="peer-focus:font-medium absolute text-sm  duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 rtl:peer-focus:translate-x-1/4 peer-focus:text-primary  peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6">Name</label>
                     </div>
                     <div className="relative z-0 w-full mb-5 group">
-                        <input type="text" name="photourl" id="floating_photourl" className="block py-2.5 px-0 w-full text-sm bg-transparent border-0 border-b-2 border-base-100 appearance-none focus:outline-none focus:ring-0 focus:border-primary peer" placeholder=" "/>
+                        <input type="text" name="photourl" id="floating_photourl" className="block py-2.5 px-0 w-full text-sm bg-transparent border-0 border-b-2 border-base-100 appearance-none focus:outline-none focus:ring-0 focus:border-primary peer" placeholder=" " />
                         <label htmlFor="floating_photourl" className="peer-focus:font-medium absolute text-sm  duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 rtl:peer-focus:translate-x-1/4 peer-focus:text-primary  peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6">Photo URL</label>
                     </div>
                     <div className="relative z-0 w-full mb-5 group">
-                        <input type="email" name="email" id="floating_email" className="block py-2.5 px-0 w-full text-sm bg-transparent border-0 border-b-2 border-base-100 appearance-none focus:outline-none focus:ring-0 focus:border-primary peer" placeholder=" "/>
+                        <input type="email" name="email" id="floating_email" className="block py-2.5 px-0 w-full text-sm bg-transparent border-0 border-b-2 border-base-100 appearance-none focus:outline-none focus:ring-0 focus:border-primary peer" placeholder=" " />
                         <label htmlFor="floating_email" className="peer-focus:font-medium absolute text-sm  duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 rtl:peer-focus:translate-x-1/4 peer-focus:text-primary  peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6">Email address</label>
                     </div>
                     <div className="relative z-0 w-full mb-5 group">
-                        <input type="password" name="password" id="floating_password" className="block py-2.5 px-0 w-full text-sm bg-transparent border-0 border-b-2 border-base-100 appearance-none focus:outline-none focus:ring-0 focus:border-primary peer" placeholder=" "/>
+                        <input type="password" name="password" id="floating_password" className="block py-2.5 px-0 w-full text-sm bg-transparent border-0 border-b-2 border-base-100 appearance-none focus:outline-none focus:ring-0 focus:border-primary peer" placeholder=" " />
                         <label htmlFor="floating_password" className="peer-focus:font-medium absolute text-sm  duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 rtl:peer-focus:translate-x-1/4 peer-focus:text-primary  peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6">Password</label>
                     </div>
                     <div className="relative z-0 w-full mb-5 group">
-                        <input type="password" name="confirm_password" id="floating_repeat_password" className="block py-2.5 px-0 w-full text-sm bg-transparent border-0 border-b-2 border-base-100 appearance-none focus:outline-none focus:ring-0 focus:border-primary peer" placeholder=" "/>
+                        <input type="password" name="confirm_password" id="floating_repeat_password" className="block py-2.5 px-0 w-full text-sm bg-transparent border-0 border-b-2 border-base-100 appearance-none focus:outline-none focus:ring-0 focus:border-primary peer" placeholder=" " />
                         <label htmlFor="floating_repeat_password" className="peer-focus:font-medium absolute text-sm  duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 rtl:peer-focus:translate-x-1/4 peer-focus:text-primary  peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6">Confirm password</label>
                     </div>
                     <div className="flex items-center mb-5">

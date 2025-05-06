@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import Hero from '../component/Hero/Hero';
 import HowItWorks from '../component/HowItWorks/HowItWorks';
 import TopCompanies from '../component/TopCompanies/TopCompanies';
@@ -7,7 +7,6 @@ import TopCompanies from '../component/TopCompanies/TopCompanies';
 // import { ContextData } from '../Provider/AuthProvider';
 import Counter from '../component/Counter/Counter';
 import Newsletter from '../component/Newsletter/Newsletter';
-import { Helmet } from 'react-helmet';
 import { motion, useScroll, useSpring } from "framer-motion";
 
 
@@ -29,6 +28,9 @@ const Home = () => {
         visible: { opacity: 1, y: 0 }
     };
 
+    useEffect(() => {
+        document.title = "Home";
+    }, []);
 
     return (
         <>
@@ -45,10 +47,6 @@ const Home = () => {
                     zIndex: 100
                 }}
             />
-
-            <Helmet>
-                <title>Home</title>
-            </Helmet>
 
             <motion.div
                 initial="hidden"

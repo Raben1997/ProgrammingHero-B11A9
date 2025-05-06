@@ -2,6 +2,7 @@ import React, { createContext, useEffect, useState } from 'react';
 import { createUserWithEmailAndPassword, GoogleAuthProvider, onAuthStateChanged, sendEmailVerification, sendPasswordResetEmail, signInWithEmailAndPassword, signInWithPopup, signOut, updateProfile } from "firebase/auth";
 import { auth } from '../firebase/firebase.config';
 import { toast } from 'react-toastify';
+import Loading from '../component/Loading/Loading';
 
 export const ContextData = createContext();
 
@@ -9,6 +10,7 @@ export const ContextData = createContext();
 const AuthProvider = ({ children }) => {
 
     const [user, setUser] = useState(null);
+    const [loading, setLoading] = useState(true);
 
     const handleSignUp = (name, photourl, email, password, confirm_password, termcheck, navigate) => {
 
@@ -176,6 +178,7 @@ const AuthProvider = ({ children }) => {
 
         const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
             setUser(currentUser);
+            setLoading(false);
         });
 
         return () => {
@@ -183,6 +186,10 @@ const AuthProvider = ({ children }) => {
         }
 
     }, [])
+
+    if (loading) {
+        return <Loading></Loading>;
+    }
 
     console.log(user);
 

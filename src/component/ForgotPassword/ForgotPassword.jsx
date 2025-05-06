@@ -1,7 +1,6 @@
-import React, { useContext } from 'react';
+import React, { useContext, useEffect } from 'react';
 import { Link } from 'react-router';
 import { ContextData } from '../../Provider/AuthProvider';
-import { Helmet } from 'react-helmet';
 
 const ForgotPassword = () => {
 
@@ -13,11 +12,12 @@ const ForgotPassword = () => {
         handleForgotPassword(email);
     }
 
+    useEffect(() => {
+        document.title = "Forgot Password";
+      }, []);
+
     return (
         <div className='py-8 md:py-12 lg:py-16 xl:py-20 max-sm:px-3'>
-            <Helmet>
-                <title>Forgot Password</title>
-            </Helmet>
             <div className='max-w-lg mx-auto bg-base-200 p-6 md:p-10 rounded-2xl'>
                 <h3 className='pb-4 md:pb-6 text-primary'>Forgot Password</h3>
                 <form onSubmit={handleForgot}>

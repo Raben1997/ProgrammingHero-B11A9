@@ -6,8 +6,6 @@ import { ContextData } from '../../Provider/AuthProvider';
 
 export const links = <>
     <li><NavLink to={"/"}>Home</NavLink></li>
-    <li><NavLink to={"/about"}>About</NavLink></li>
-    <li><NavLink to={"/job-listings"}>Job Listings</NavLink></li>
 </>;
 
 
